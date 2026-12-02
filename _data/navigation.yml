@@ -10,6 +10,8 @@ main:
         url: /poli-sci/
       - page: "Toxicity & Online Games"
         url: /online-toxicity/
+      - page: "Deepfakes & Synthetic Media"
+        url: /deepfakes/
       - divider: true
       - page: "Tools & Resources"
         url: /tools-and-resources/

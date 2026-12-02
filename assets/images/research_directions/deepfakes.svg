@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 463 716" width="463" height="716">
+  <!-- Research-direction banner: pale one-hue shapes on a soft gradient, echoing the homepage icon
+       (image frame + magnifying glass), large and bleeding off the bottom-right like the other banners. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eff1f1"/>
+      <stop offset="1" stop-color="#e4edf2"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="463" height="716" rx="12"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="463" height="716" fill="url(#bg)"/>
+
+    <!-- small accent, like the faint icon on the other banners -->
+    <path d="M118 236 l9 25 l25 9 l-25 9 l-9 25 l-9 -25 l-25 -9 l25 -9 z" fill="#d6e3ea"/>
+
+    <!-- large image frame with mountains and sun -->
+    <g fill="#d3e2ea">
+      <path d="M58 330 h300 a34 34 0 0 1 34 34 v226 a34 34 0 0 1 -34 34 h-300 a34 34 0 0 1 -34 -34 v-226 a34 34 0 0 1 34 -34 z
+               M70 368 v214 a8 8 0 0 0 8 8 h260 a8 8 0 0 0 8 -8 v-214 a8 8 0 0 0 -8 -8 h-260 a8 8 0 0 0 -8 8 z" fill-rule="evenodd"/>
+      <circle cx="282" cy="426" r="34"/>
+      <path d="M78 582 v-60 l92 -96 a14 14 0 0 1 20 0 l88 92 l30 -30 a14 14 0 0 1 20 0 l18 19 v75 z"/>
+    </g>
+
+    <!-- magnifying glass over the corner, handle running off the edge -->
+    <circle cx="360" cy="598" r="112" fill="#e9f0f4"/>
+    <circle cx="360" cy="598" r="96" fill="none" stroke="#c4d8e3" stroke-width="30"/>
+    <line x1="430" y1="668" x2="520" y2="758" stroke="#c4d8e3" stroke-width="44" stroke-linecap="round"/>
+  </g>
+</svg>

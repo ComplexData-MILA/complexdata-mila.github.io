@@ -374,6 +374,7 @@ Emma Kondrup:
     start_date: Winter 2026
     research_directions:
     - poli-sci
+    - deepfakes
   social_media_links:
   - label: Website
     url: https://ekmpa.github.io
@@ -474,7 +475,7 @@ Andrew Lin:
 Victor Livernoche:
   name: Victor Livernoche
   avatar: /assets/images/bio/victor.livernoche.avatar.webp
-  bio: Working on generative AI
+  bio: Deepfake detection, generative AI and synthetic media in online political discourse.
   semantic_scholar_id: "2219226719"
   username: victor.livernoche
   auto_update_publications: false
@@ -486,7 +487,10 @@ Victor Livernoche:
     affiliation: Mila, McGill
     research_directions:
     - poli-sci
+    - deepfakes
   social_media_links:
+  - label: Website
+    url: https://vicliv.ca
   - label: Twitter
     url: https://x.com/VicLvne
   - label: GitHub

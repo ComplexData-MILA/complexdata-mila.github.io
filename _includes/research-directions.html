@@ -18,10 +18,17 @@
     <a href="{{ r.url | relative_url }}" title="{{r.title}}">
 
       {% if page.url == "/" %}
-      {% assign logo_name = home-logos[forloop.index0] %}
-      {% if logo_name %}
+      {% comment %} A direction can set its own icon with `home_logo`; otherwise fall back to the list above. {% endcomment %}
+      {% if r.home_logo %}
+      {% assign logo_src = r.home_logo %}
+      {% elsif home-logos[forloop.index0] %}
+      {% assign logo_src = '/assets/images/home/' | append: home-logos[forloop.index0] %}
+      {% else %}
+      {% assign logo_src = nil %}
+      {% endif %}
+      {% if logo_src %}
       <span class="direction-logo-wrap">
-        <img class="direction-logo" src="{{ '/assets/images/home/' | append: logo_name | relative_url }}" alt="{{ r.title }} logo">
+        <img class="direction-logo" src="{{ logo_src | relative_url }}" alt="{{ r.title }} logo">
       </span>
       {% endif %}
 

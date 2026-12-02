@@ -1,5 +1,5 @@
 ---
-category: poli-sci
+category: deepfakes
 paper_date: 2025-09-11  # date of the most recent paper; entries are listed newest first
 links:
   - label: Deepfake detector

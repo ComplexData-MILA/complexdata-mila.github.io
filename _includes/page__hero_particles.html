@@ -1,5 +1,8 @@
 {% assign research_logo_url = nil %}
 {% if page.category == "research-directions" or page.collection == "research_directions" %}
+{% if page.home_logo %}
+{% assign research_logo_url = page.home_logo %}
+{% endif %}
 {% case page.title %}
 {% when "Temporal Graph Learning" %}
 {% assign research_logo_url = "/assets/images/home/TGL.png" %}
